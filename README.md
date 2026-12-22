@@ -1,4 +1,8 @@
 > [!IMPORTANT]
+> **[Download TimeShift VR R136](https://github.com/Monsterdeadwood/TimeShiftVR/releases/download/timeshift-vr-r136/TimeShiftVR_R136_Steam_Frame_Menu_20261212.zip)** · [Release notes](https://github.com/Monsterdeadwood/TimeShiftVR/releases/tag/timeshift-vr-r136)
+>
+> R136 includes the Steam Frame controller pause shortcut and the R135 OpenXR fixes.
+>
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the TimeShift VR thread](https://discord.com/channels/747967102895390741/1564275115871707167)**
