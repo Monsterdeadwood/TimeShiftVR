@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **[Download TimeShift VR R136](https://github.com/Monsterdeadwood/TimeShiftVR/releases/download/timeshift-vr-r136/TimeShiftVR_R136_Steam_Frame_Menu_20261212.zip)** · [Release notes](https://github.com/Monsterdeadwood/TimeShiftVR/releases/tag/timeshift-vr-r136)
+> **[Download TimeShift VR R150](https://github.com/Monsterdeadwood/TimeShiftVR/releases/download/timeshift-vr-r150/TimeShiftVR_R150_ShadowPass_OpenXR_20261228.zip)** · [Release notes](https://github.com/Monsterdeadwood/TimeShiftVR/releases/tag/timeshift-vr-r150)
 >
-> R136 includes the Steam Frame controller pause shortcut and the R135 OpenXR fixes.
+> R150 changes how the game draws shadows. It keeps existing lights and shadow resolution. Performance varies by scene.
 >
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the TimeShift VR thread](https://discord.com/channels/747967102895390741/1564275115871707167)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> Share feedback in the game’s Flat2VR thread.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="TimeShift VR" width="590">
@@ -44,7 +44,7 @@ Start the game at a different time of day with new weather. Watch wind push the 
 ## Installation
 
 1. Install the original **TimeShift** on PC.
-2. **Put the mod archive next to `TimeShift.exe`** in the `bin` folder. Extract the entire archive one level up, into the main TimeShift folder. The `Put Me in Folder of Game` folder should sit beside `bin`.
+2. Back up the previous mod folder. Extract the archive into the main TimeShift folder so `Put Me in Folder of Game` sits beside `bin`. You can reuse `VR_SETTINGS.json`.
 3. Connect your PC VR headset, select your OpenXR runtime, and run **`RUN.bat`** from the extracted mod folder.
 
 <a name="screenshots"></a>
